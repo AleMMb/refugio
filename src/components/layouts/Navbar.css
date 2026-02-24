@@ -1,0 +1,245 @@
+.navbar {
+  background: var(--navbar-bg);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+.logo-img {
+  width: 45px;
+  fill: var(--accent-color);
+  transition: 0.3s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.1);
+  fill: var(--text-color);
+}
+
+.arrow-icon {
+  display: inline-block;
+  margin-left: 5px;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 0.8rem;
+}
+
+.has-submenu.open .arrow-icon {
+  transform: rotate(180deg);
+  color: var(--accent-color);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a,
+.submenu-btn {
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 1rem;
+  font-weight: bold;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+
+}
+
+.nav-links li a:hover,
+.submenu-btn:hover {
+  color: var(--accent-color);
+
+}
+
+.has-submenu {
+  position: relative;
+}
+
+.submenu {
+  list-style: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: var(--submenu-bg);
+  backdrop-filter: blur(10px);
+  min-width: 180px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  display: none;
+  padding: 0.5rem 0;
+  z-index: 100;
+}
+
+.has-submenu.open .submenu {
+  display: block;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.submenu li a {
+  padding: 0.7rem 1.2rem;
+  width: 100%;
+}
+
+.theme-btn {
+  background: var(--section-bg);
+  border-radius: 5px;
+  border: none;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.mode-icon {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  transition: transform 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55),
+    opacity 0.5s ease,
+    color 0.4s ease;
+  pointer-events: none;
+}
+
+.theme-btn.light .icon-moon {
+  transform: scale(1) rotate(0);
+  opacity: 1;
+  color: #1e3a8a;
+}
+
+.theme-btn.light .icon-sun {
+  transform: scale(0) rotate(-90deg);
+  opacity: 0;
+}
+
+.theme-btn.dark .icon-moon {
+  transform: scale(0) rotate(90deg);
+  opacity: 0;
+}
+
+.theme-btn.dark .icon-sun {
+  transform: scale(1) rotate(0);
+  opacity: 1;
+  color: #fbbf24;
+  filter: drop-shadow(0 0 4px rgba(251, 191, 36, 0.4));
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: var(--text-color);
+  transition: 0.3s;
+}
+
+/* Responsive Mobile */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+    position: relative;
+    z-index: 1001;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+
+    position: fixed;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background: var(--navbar-bg);
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 0.4s ease, visibility 0.4s;
+    z-index: 1000;
+    overflow-y: auto;
+  }
+
+  .nav-links.open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .nav-links li {
+    width: 100%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  .nav-links li a,
+  .submenu-btn {
+    padding: 1.2rem 2rem;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .submenu {
+    position: static;
+    box-shadow: none;
+    background: transparent;
+    padding-left: 1.5rem;
+    width: 100%;
+    backdrop-filter: none;
+    display: none;
+  }
+
+  .has-submenu.open .submenu {
+    display: block;
+  }
+
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 6px);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -7px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,92 @@
+/* IMPACT SECTION */
+
+.impact-section {
+  padding: 6rem 2rem;
+  background: var(--bg-color);
+  transition: background 0.3s ease;
+}
+
+.impact-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.impact-image {
+  height: 450px;
+  border-radius: 24px;
+  background: url("https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8") center/cover no-repeat;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.4s ease;
+}
+
+.impact-image:hover {
+  transform: scale(1.03);
+}
+
+.impact-content h2 {
+  font-size: 2.4rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-main);
+}
+
+.impact-content p {
+  line-height: 1.8;
+  color: var(--text-color);
+  margin-bottom: 2rem;
+}
+
+/* STATS */
+
+.impact-stats {
+  display: flex;
+  gap: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.impact-stats h3 {
+  font-size: 2rem;
+  color: var(--accent-color);
+}
+
+.impact-stats span {
+  font-size: 0.9rem;
+  color: var(--text-color);
+}
+
+/* BUTTON */
+
+.impact-btn {
+  padding: 1rem 2.5rem;
+  border-radius: 40px;
+  border: none;
+  background: var(--accent-color);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.impact-btn:hover {
+  transform: translateY(-4px);
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .impact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-image {
+    height: 350px;
+  }
+
+  .impact-stats {
+    justify-content: space-between;
+  }
+}

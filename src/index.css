@@ -1,0 +1,38 @@
+:root {
+  --bg-color: rgb(249,249,249);
+  --text-color: rgb(51, 51, 51);
+  --navbar-bg: rgb(255, 255, 255);
+  --submenu-bg: rgba(255, 255, 255, 0.87);
+  --section-bg: rgba(236, 233, 233, 0.855);
+  --accent-color: rgb(76, 175, 80);
+  --card-bg:rgb(249, 249, 249);
+}
+
+[data-theme="dark"] {
+  --bg-color: rgb(51, 51, 51);
+  --text-color: rgb(249, 249, 249);
+  --navbar-bg: rgb(34, 34, 34);
+  --submenu-bg: rgb(68, 68, 68);
+  --section-bg: rgb(68, 68, 68);
+  --accent-color: rgb(102, 187, 106);
+  --card-bg: rgb(68, 68, 68);
+};
+
+
+
+@font-face {
+  font-family: 'spline';
+  font-weight: 100 900;
+  src: url('./assets/fonts/SplineSans-Variable.woff2') format('woff2-variations');
+  font-display: swap;
+}
+
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+  font-family: 'spline', sans-serif;
+  margin: 0%;
+  padding: 0%;
+}

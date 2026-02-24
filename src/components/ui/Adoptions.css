@@ -1,0 +1,141 @@
+.adoptions {
+  padding: 20px;
+}
+
+
+/* Adoptions.css */
+
+.adoptions-header {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.filters-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: var(--section-bg); /* Un fondo muy sutil para la barra de filtros */
+  border-radius: 12px;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.filter-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-color);
+}
+
+/* El Select Pro */
+.select-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.custom-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 0.6rem 2.5rem 0.6rem 1.2rem;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+  width: 100%; /* Asegura que llene el wrapper */
+}
+
+/* La flecha hecha con CSS */
+.select-wrapper::after {
+  content: "";
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%) rotate(0deg); /* Estado inicial */
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 6px solid var(--accent-color); /* AQUÍ USA TU COLOR */
+  pointer-events: none;
+  transition: transform 0.3s ease; /* Animación de rotación */
+}
+
+/* Animación: Cuando el select tiene el foco (clic), la flecha rota 180 grados */
+.select-wrapper:focus-within::after {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+/* Tu color de acento en el borde al hacer foco */
+.custom-select:focus {
+  border-color: var(--accent-color);
+}
+
+.custom-select:focus {
+  border-color: var(--accent-color); /* Aquí usamos tu color */
+}
+
+/* El Checkbox Pro */
+.custom-checkbox-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-left: 30px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  user-select: none;
+}
+
+.custom-checkbox-container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.checkmark {
+  position: absolute;
+  left: 0;
+  height: 20px;
+  width: 20px;
+  background-color: var(--navbar-bg);
+  border-radius: 4px;
+  transition: all 0.3s;
+}
+
+.custom-checkbox-container:hover input ~ .checkmark {
+  background-color: #ccc;
+}
+
+.custom-checkbox-container input:checked ~ .checkmark {
+  background-color: var(--accent-color); /* Tu color cuando está activo */
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.custom-checkbox-container input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.custom-checkbox-container .checkmark:after {
+  left: 7px;
+  top: 3px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}

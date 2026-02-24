@@ -1,0 +1,205 @@
+[
+  {
+    "id": 1,
+    "name": "Luna",
+    "species": "dog",
+    "age": "2 años",
+    "sex": "hembra",
+    "neutered": true,
+    "description": "Cariñosa, tranquila y muy sociable con niños.",
+    "image": "./../src/assets/img/luna.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Max",
+    "species": "dog",
+    "age": "4 años",
+    "sex": "macho",
+    "neutered": false,
+    "description": "Activo, protector y leal.",
+    "image": "./../src/assets/img/max.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Nala",
+    "species": "dog",
+    "age": "1 año",
+    "sex": "hembra",
+    "neutered": true,
+    "description": "Juguetona y muy inteligente.",
+    "image": "./../src/assets/img/nala.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Rocky",
+    "species": "dog",
+    "age": "6 años",
+    "sex": "macho",
+    "neutered": true, 
+    "description": "Tranquilo y obediente, ideal para departamento.",
+    "image": "./../src/assets/img/rocky.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Toby",
+    "species": "dog",
+    "age": "3 años",
+    "sex": "macho",
+    "neutered": false,
+    "description": "Muy energético, necesita paseos diarios.",
+    "image": "./../src/assets/img/toby.jpg"
+  },
+
+  {
+    "id": 6,
+    "name": "Michi",
+    "species": "cat",
+    "age": "2 años",
+    "sex": "macho",
+    "neutered": true,
+    "description": "Independiente pero cariñoso.",
+    "image": "./../src/assets/img/michi.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Lola",
+    "species": "cat",
+    "age": "1 año",
+    "sex": "hembra",
+    "neutered": true,
+    "description": "Curiosa y muy juguetona.",
+    "image": "./../src/assets/img/lola.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Simón",
+    "species": "cat",
+    "age": "5 años",
+    "sex": "macho",
+    "neutered": true,
+    "description": "Calmado, ideal para compañía.",
+    "image": "./../src/assets/img/simon.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Kira",
+    "species": "cat",
+    "age": "3 años",
+    "sex": "hembra",
+    "neutered": false,
+    "description": "Muy dulce y sociable.",
+    "image": "./../src/assets/img/kira.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Tom",
+    "species": "cat",
+    "age": "4 años",
+    "sex": "macho",
+    "neutered": true,
+    "description": "Dormilón y amigable.",
+    "image": "./../src/assets/img/tom.jpg"
+  },
+
+  {
+    "id": 11,
+    "name": "Coco",
+    "species": "other",
+    "age": "1 año",
+    "sex": "macho",
+    "neutered": false,
+    "description": "Conejo tranquilo y dócil.",
+    "image": "./../src/assets/img/coco.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Nube",
+    "species": "other",
+    "age": "2 años",
+    "sex": "hembra",
+    "neutered": false,
+    "description": "Conejita blanca, muy curiosa.",
+    "image": "./../src/assets/img/nube.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Kiwi",
+    "species": "other",
+    "age": "8 meses",
+    "sex": "hembra",
+    "neutered": false,
+    "description": "Ave pequeña, alegre y activa.",
+    "image": "./../src/assets/img/kiwi.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Pepe",
+    "species": "other",
+    "age": "3 años",
+    "sex": "macho",
+    "neutered": false,
+    "description": "Muy sociable y dócil.",
+    "image": "./../src/assets/img/pepe.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Lilo",
+    "species": "other",
+    "age": "1 año",
+    "sex": "hembra",
+    "neutered": false,
+    "description": "Hurón curioso y juguetón.",
+    "image": "./../src/assets/img/lilo.jpg"
+  },
+
+  {
+    "id": 16,
+    "name": "Bruno",
+    "species": "dog",
+    "age": "7 años",
+    "sex": "macho",
+    "neutered": true,
+    "description": "Senior, muy tranquilo y noble.",
+    "image": "./../src/assets/img/bruno.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Maya",
+    "species": "dog",
+    "age": "2 años",
+    "sex": "hembra",
+    "neutered": true,
+    "description": "Obediente y muy cariñosa.",
+    "image": "./../src/assets/img/maya.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Salem",
+    "species": "cat",
+    "age": "6 años",
+    "sex": "macho",
+    "neutered": true,
+    "description": "cat negro, muy tranquilo.",
+    "image": "./../src/assets/img/salem.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Mila",
+    "species": "cat",
+    "age": "9 meses",
+    "sex": "hembra",
+    "neutered": false,
+    "description": "Pequeña y muy activa.",
+    "image": "./../src/assets/img/mila.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Bolt",
+    "species": "dog",
+    "age": "3 años",
+    "sex": "macho",
+    "neutered": true,
+    "description": "Rápido, juguetón y leal.",
+    "image": "./../src/assets/img/bolt.jpg"
+  }
+]
